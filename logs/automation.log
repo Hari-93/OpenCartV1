@@ -1,0 +1,141 @@
+01/29/2026 18:47:50 - INFO - *** test_001_AccountReg Started ***
+01/29/2026 18:47:50 - INFO - Launching Application
+01/29/2026 18:47:50 - INFO - Clicking on My Account --> Register
+01/29/2026 18:47:51 - INFO - Providing customer details for Registration
+01/29/2026 18:47:52 - INFO - Account Registration is Passed
+01/29/2026 18:47:52 - INFO - *** test_001_AccountReg Ended ***
+01/29/2026 18:48:24 - INFO - *** test_001_AccountReg Started ***
+01/29/2026 18:48:24 - INFO - Launching Application
+01/29/2026 18:48:24 - INFO - Clicking on My Account --> Register
+01/29/2026 18:48:25 - INFO - Providing customer details for Registration
+01/29/2026 18:48:26 - INFO - Account Registration is Passed
+01/29/2026 18:48:26 - INFO - *** test_001_AccountReg Ended ***
+01/29/2026 22:44:36 - INFO - *** test_001_AccountReg Started ***
+01/29/2026 23:03:33 - INFO - *** test_001_AccountReg Started ***
+01/29/2026 23:11:10 - INFO - *** test_001_AccountReg Started ***
+01/30/2026 18:57:37 - INFO - *** test_001_AccountReg Started ***
+01/30/2026 21:59:13 - INFO - *** test_001_AccountReg Started ***
+01/30/2026 21:59:14 - INFO - Launching Application
+01/30/2026 21:59:18 - INFO - Clicking on My Account --> Register
+01/30/2026 21:59:20 - INFO - Providing customer details for Registration
+01/30/2026 21:59:22 - INFO - Verifying confirmation message
+01/30/2026 21:59:22 - INFO - Account Registration is Passed
+01/30/2026 21:59:22 - INFO - *** test_001_AccountReg Ended ***
+01/30/2026 22:42:55 - INFO - *** test_001_AccountReg Started ***
+01/30/2026 22:46:26 - INFO - *** test_001_AccountReg Started ***
+01/30/2026 22:51:50 - INFO - *** test_001_AccountReg Started ***
+01/30/2026 22:51:53 - INFO - Launching Application
+01/30/2026 22:51:53 - INFO - Clicking on My Account --> Register
+01/30/2026 22:51:54 - INFO - Providing customer details for Registration
+01/30/2026 22:51:56 - INFO - Verifying confirmation message
+01/30/2026 22:51:56 - INFO - Account Registration is Passed
+01/30/2026 22:51:56 - INFO - *** test_001_AccountReg Ended ***
+02/02/2026 13:38:07 - INFO - *****Starting test_002_login*****
+02/02/2026 13:44:22 - INFO - *****Starting test_002_login*****
+02/02/2026 14:16:25 - INFO - *****Starting test_002_login*****
+02/02/2026 14:16:54 - INFO - *****Starting test_002_login*****
+02/02/2026 14:17:17 - INFO - *****Starting test_002_login*****
+02/02/2026 14:40:32 - INFO - *****Starting test_002_login*****
+02/02/2026 14:40:35 - INFO - ***** End of test_002_login *****
+02/02/2026 15:11:09 - INFO - *** test_001_AccountReg Started ***
+02/02/2026 15:11:10 - INFO - Launching Application
+02/02/2026 15:11:10 - INFO - Clicking on My Account --> Register
+02/02/2026 15:11:12 - INFO - Providing customer details for Registration
+02/02/2026 15:11:14 - INFO - Verifying confirmation message
+02/02/2026 15:11:14 - INFO - Account Registration is Passed
+02/02/2026 15:11:14 - INFO - *** test_001_AccountReg Ended ***
+02/02/2026 15:11:28 - INFO - *****Starting test_002_login*****
+02/02/2026 15:11:31 - INFO - ***** End of test_002_login *****
+02/08/2026 14:49:32 - INFO - *** test_001_AccountReg Started ***
+02/08/2026 14:49:35 - INFO - Launching Application
+02/08/2026 14:49:35 - INFO - Clicking on My Account --> Register
+02/08/2026 14:49:35 - INFO - Providing customer details for Registration
+02/08/2026 14:49:38 - INFO - Verifying confirmation message
+02/08/2026 14:49:38 - ERROR - Account Registration is Failed
+02/08/2026 14:49:38 - INFO - Account Registration is Passed
+02/08/2026 14:49:38 - INFO - *** test_001_AccountReg Ended ***
+02/08/2026 14:49:54 - INFO - *****Starting test_002_login*****
+02/08/2026 16:00:57 - INFO - *** test_001_AccountReg Started ***
+02/08/2026 16:00:58 - INFO - Launching Application
+02/08/2026 16:00:59 - INFO - Clicking on My Account --> Register
+02/08/2026 16:01:00 - INFO - Providing customer details for Registration
+02/08/2026 16:01:02 - INFO - Verifying confirmation message
+02/08/2026 16:01:02 - INFO - Account Registration is Passed
+02/08/2026 16:01:02 - INFO - *** test_001_AccountReg Ended ***
+02/08/2026 16:01:17 - INFO - *****Starting test_002_login*****
+02/08/2026 16:02:17 - INFO - *** test_001_AccountReg Started ***
+02/08/2026 16:02:19 - INFO - Launching Application
+02/08/2026 16:02:19 - INFO - Clicking on My Account --> Register
+02/08/2026 16:02:19 - INFO - Providing customer details for Registration
+02/08/2026 16:02:22 - INFO - Verifying confirmation message
+02/08/2026 16:02:22 - INFO - Account Registration is Passed
+02/08/2026 16:02:22 - INFO - *** test_001_AccountReg Ended ***
+02/08/2026 16:02:34 - INFO - *****Starting test_002_login*****
+02/08/2026 16:19:36 - INFO - *** test_001_AccountReg Started ***
+02/08/2026 16:19:37 - INFO - Launching Application
+02/08/2026 16:19:37 - INFO - Clicking on My Account --> Register
+02/08/2026 16:19:38 - INFO - Providing customer details for Registration
+02/08/2026 16:19:40 - INFO - Verifying confirmation message
+02/08/2026 16:19:40 - INFO - Account Registration is Passed
+02/08/2026 16:19:40 - INFO - *** test_001_AccountReg Ended ***
+02/08/2026 16:19:53 - INFO - *****Starting test_002_login*****
+02/08/2026 16:23:19 - INFO - *** test_001_AccountReg Started ***
+02/08/2026 16:23:20 - INFO - Launching Application
+02/08/2026 16:23:20 - INFO - Clicking on My Account --> Register
+02/08/2026 16:23:21 - INFO - Providing customer details for Registration
+02/08/2026 16:23:22 - INFO - Verifying confirmation message
+02/08/2026 16:23:23 - ERROR - Account Registration is Failed
+02/08/2026 16:23:34 - INFO - *****Starting test_002_login*****
+02/08/2026 16:23:37 - INFO - ***** End of test_002_login *****
+02/08/2026 16:26:35 - INFO - *** test_001_AccountReg Started ***
+02/08/2026 16:26:36 - INFO - Launching Application
+02/08/2026 16:26:36 - INFO - Clicking on My Account --> Register
+02/08/2026 16:26:38 - INFO - Providing customer details for Registration
+02/08/2026 16:26:39 - INFO - Verifying confirmation message
+02/08/2026 16:26:39 - INFO - Account Registration is Passed
+02/08/2026 16:26:39 - INFO - *** test_001_AccountReg Ended ***
+02/08/2026 16:27:03 - INFO - *** test_001_AccountReg Started ***
+02/08/2026 16:27:04 - INFO - Launching Application
+02/08/2026 16:27:04 - INFO - Clicking on My Account --> Register
+02/08/2026 16:27:05 - INFO - Providing customer details for Registration
+02/08/2026 16:27:07 - INFO - Verifying confirmation message
+02/08/2026 16:27:07 - INFO - Account Registration is Passed
+02/08/2026 16:27:07 - INFO - *** test_001_AccountReg Ended ***
+02/08/2026 16:27:20 - INFO - *****Starting test_002_login*****
+02/08/2026 16:27:58 - INFO - *****Starting test_002_login*****
+02/08/2026 16:28:01 - INFO - ***** End of test_002_login *****
+02/10/2026 15:09:42 - INFO - *** Starting test_003_login_DataDriven***
+02/10/2026 15:15:19 - INFO - *** Starting test_003_login_DataDriven***
+02/10/2026 15:23:09 - INFO - *** Starting test_003_login_DataDriven***
+02/10/2026 15:30:24 - INFO - *** Starting test_003_login_DataDriven***
+02/10/2026 15:30:31 - INFO - DDT Results: ['Fail']
+02/10/2026 15:35:06 - INFO - *** Starting test_003_login_DataDriven***
+02/10/2026 15:35:25 - INFO - DDT Results: ['Fail', 'Pass', 'Pass', 'Pass']
+02/10/2026 15:38:53 - INFO - *** Starting test_003_login_DataDriven***
+02/10/2026 20:25:31 - INFO - *** Starting test_003_login_DataDriven***
+02/10/2026 21:46:45 - INFO - *****Starting test_002_login*****
+02/10/2026 21:46:50 - INFO - ***** End of test_002_login *****
+02/10/2026 21:47:55 - INFO - *** test_001_AccountReg Started ***
+02/10/2026 21:47:56 - INFO - Launching Application
+02/10/2026 21:47:56 - INFO - Clicking on My Account --> Register
+02/10/2026 21:47:57 - INFO - Providing customer details for Registration
+02/10/2026 21:47:59 - INFO - Verifying confirmation message
+02/10/2026 21:47:59 - INFO - Account Registration is Passed
+02/10/2026 21:47:59 - INFO - *** test_001_AccountReg Ended ***
+02/10/2026 21:48:14 - INFO - *****Starting test_002_login*****
+02/12/2026 15:45:31 - INFO - *****Starting test_002_login*****
+02/12/2026 15:46:23 - INFO - ***** End of test_002_login *****
+02/12/2026 15:46:55 - INFO - *** test_001_AccountReg Started ***
+02/12/2026 15:46:58 - INFO - Launching Application
+02/12/2026 15:46:58 - INFO - Clicking on My Account --> Register
+02/12/2026 15:46:59 - INFO - Providing customer details for Registration
+02/12/2026 15:47:00 - INFO - Verifying confirmation message
+02/12/2026 15:47:00 - INFO - Account Registration is Passed
+02/12/2026 15:47:00 - INFO - *** test_001_AccountReg Ended ***
+02/12/2026 15:58:55 - INFO - *** Starting test_003_login_DataDriven***
+02/12/2026 16:01:45 - INFO - *** Starting test_003_login_DataDriven***
+02/12/2026 18:59:01 - INFO - *****Starting test_002_login*****
+02/12/2026 19:00:04 - INFO - *****Starting test_002_login*****
+02/12/2026 19:00:11 - INFO - ***** End of test_002_login *****
+02/12/2026 19:10:51 - INFO - *****Starting test_002_login*****
+02/12/2026 19:10:56 - INFO - ***** End of test_002_login *****
